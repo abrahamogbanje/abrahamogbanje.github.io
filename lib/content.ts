@@ -94,7 +94,7 @@ export const projects = {
         { href: "https://github.com/abrahamogbanje/propbrain-ai", label: "Source code", ariaLabel: "PropBrain AI source code on GitHub" }, */
         {
           href: "https://propbrainai.vercel.app",
-          label: "Sample report",
+          label: "Explore PropBrain AI",
           ariaLabel: "PropBrain AI sample report",
         },
       ] as ProjectLink[],
