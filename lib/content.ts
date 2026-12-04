@@ -15,7 +15,7 @@ export const site = {
     "Building reliable, accessible web applications with Go and Python. Growing into AI-native engineering.",
   // AFTER YOU HAVE A LIVE URL: put it here (e.g. "https://abrahamogbanje.github.io").
   // It fills in og:url, og:image and the canonical link for nicer link previews.
-  url: "" as string,
+  url: "https://abrahamogbanje.github.io" as string,
   email: "creativeuivison@gmail.com",
   // CV: replace public/Ogbanje_Abraham_CV.pdf with a new file of the SAME NAME.
   cvFile: "/Ogbanje_Abraham_CV.pdf",
