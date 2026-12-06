@@ -57,6 +57,7 @@ export default function Hero() {
               stagger={0.045}
               className="hero-line hero-line-accent"
             />
+            <SplitReveal text={site.surname} play={ready} delay={0.65} stagger={0.045} className="hero-line" />
           </h1>
 
           <p className="tagline">

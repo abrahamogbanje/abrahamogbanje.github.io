@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: "Page not found — Ogbanje Abraham",
+  title: "Page not found — Ogbanje Abraham Okwute",
   robots: { index: false },
 };
 

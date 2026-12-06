@@ -36,7 +36,7 @@ export const viewport: Viewport = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
-  name: "Ogbanje Abraham",
+  name: "Ogbanje Abraham Okwute",
   jobTitle: "Software Engineer",
   address: { "@type": "PostalAddress", addressCountry: "NG" },
   alumniOf: "Joseph Sarwuan Tarka University, Makurdi",

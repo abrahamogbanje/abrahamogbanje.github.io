@@ -75,7 +75,7 @@ export default function Preloader() {
             exit={{ y: -80, opacity: 0, transition: { duration: 0.8, ease: ease.inOut } }}
           >
             <div className="preloader-name">
-              {[site.firstName, site.lastName].map((w, i) => (
+              {[site.firstName, site.lastName, site.surname].map((w, i) => (
                 <span className="mask" key={w}>
                   <motion.span
                     initial={{ y: "110%" }}
