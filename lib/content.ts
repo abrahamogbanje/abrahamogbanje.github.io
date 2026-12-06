@@ -91,8 +91,11 @@ export const projects = {
       text: "An AI-assisted lease extraction service for small landlords. It turns scanned PDF leases into a clear report of tasks, financial terms and notice deadlines. Currently validating demand.",
       tags: ["AI / LLMs", "Docling OCR", "Qwen 2.5", "Modal"],
       links: [
-        /* When the propbrain-ai repository is public, add its link here:
-        { href: "https://github.com/abrahamogbanje/propbrain-ai", label: "Source code", ariaLabel: "PropBrain AI source code on GitHub" }, */
+        {
+          href: "https://github.com/abrahamogbanje/propbrain-ai",
+          label: "Source code",
+          ariaLabel: "PropBrain AI source code on GitHub",
+        },
         {
           href: "https://propbrainai.vercel.app",
           label: "Explore PropBrain AI",
