@@ -4,13 +4,14 @@
    ========================================================================== */
 
 export const site = {
-  name: "Ogbanje Abraham",
+  name: "Ogbanje Abraham Okwute",
   firstName: "Ogbanje",
   lastName: "Abraham",
-  title: "Ogbanje Abraham — Software Engineer (Go, Python, AI)",
+  surname: "Okwute",
+  title: "Ogbanje Abraham Okwute — Software Engineer (Go, Python, AI)",
   description:
-    "Ogbanje Abraham is a software engineer in Nigeria building reliable, accessible web applications with Go and Python, and growing into AI-native engineering.",
-  ogTitle: "Ogbanje Abraham — Software Engineer",
+    "Ogbanje Abraham Okwute is a software engineer in Nigeria building reliable, accessible web applications with Go and Python, and growing into AI-native engineering.",
+  ogTitle: "Ogbanje Abraham Okwute — Software Engineer",
   ogDescription:
     "Building reliable, accessible web applications with Go and Python. Growing into AI-native engineering.",
   // AFTER YOU HAVE A LIVE URL: put it here (e.g. "https://abrahamogbanje.github.io").
@@ -22,7 +23,7 @@ export const site = {
   cvDownloadName: "Ogbanje_Abraham_CV.pdf",
   // Photo: replace public/photo.jpg with a new square image of the same name (around 700x700 px).
   photo: "/photo.jpg",
-  photoAlt: "Portrait of Ogbanje Abraham in a light blue striped shirt",
+  photoAlt: "Portrait of Ogbanje Abraham Okwute in a light blue striped shirt",
 };
 
 export const nav = [
@@ -151,7 +152,7 @@ export const contact = {
 };
 
 export const footer = {
-  rights: "Ogbanje Abraham. All rights reserved.",
+  rights: "Ogbanje Abraham Okwute. All rights reserved.",
   backToTop: "Back to top",
 };
 

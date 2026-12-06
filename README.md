@@ -1,4 +1,4 @@
-# Ogbanje Abraham — Portfolio
+# Ogbanje Abraham Okwute — Portfolio
 
 Built with **Next.js** (static export), **Motion** for animation and **Lenis** for smooth scrolling.
 `npm run build` produces a plain static site in `out/`, so it still hosts free on GitHub Pages, Netlify or Cloudflare Pages.
