@@ -80,7 +80,7 @@ export const projects = {
       tags: ["Go", "HTML templates", "CSS", "Accessibility"],
       links: [
         {
-          href: "https://github.com/abrahamogbanje",
+          href: "https://github.com/abrahamogbanje/ascii-art-web",
           label: "Source code",
           ariaLabel: "ASCII Art Web source code on GitHub",
         },
